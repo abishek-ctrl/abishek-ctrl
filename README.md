@@ -1,4 +1,4 @@
-[![Abishek M. Tools that check, shrink and speed up ML models.](assets/poster.svg)](https://abishek-ctrl.github.io/portfolio/)
+[![Abishek M](assets/poster.svg)](https://abishek-ctrl.github.io/portfolio/)
 
 **Founding AI Engineer at KronosX AI Labs**, Bengaluru.
 
